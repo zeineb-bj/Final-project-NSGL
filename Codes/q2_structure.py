@@ -51,7 +51,7 @@ def main():
 
     fig, ax = plt.subplots(1, 4, figsize=(7.8, 2.3))
     for i, (label, (k, _)) in enumerate(data.items()):
-        ax[i].hist(k, bins=50, color=C[i], edgecolor="white", linewidth=0.3)
+        ax[i].hist(k, bins=50, color=C[i], linewidth=0)
         ax[i].axvline(k.mean(), color=MUTED, ls="--", lw=1)
         ax[i].set(title=label, xlabel="Degree k", ylabel="Number of nodes" if i == 0 else "")
         ax[i].text(k.mean(), ax[i].get_ylim()[1] * 0.95, f" mean {k.mean():.0f}", color=MUTED, fontsize=8)
