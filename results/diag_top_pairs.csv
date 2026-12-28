@@ -1,0 +1,10 @@
+network,metric,median_degree_top100,median_degree_network
+Swarthmore42,Common neighbors,265.0,53.0
+Swarthmore42,Jaccard,57.0,53.0
+Swarthmore42,Adamic/Adar,265.0,53.0
+MIT8,Common neighbors,352.0,50.0
+MIT8,Jaccard,4.0,50.0
+MIT8,Adamic/Adar,352.0,50.0
+Duke14,Common neighbors,359.0,74.0
+Duke14,Jaccard,2.0,74.0
+Duke14,Adamic/Adar,359.0,74.0
