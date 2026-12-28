@@ -1,4 +1,4 @@
-# NET 4103/7431 - Final project: Facebook100
+# Final project: Facebook100
 
 Code for the final project of *Network Science and Graph Learning*.
 
