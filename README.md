@@ -17,7 +17,7 @@ The dataset is **not** in the repository (too large). Unzip `fb100_gml.zip` into
 Run every command from the root of the repository.
 
 | Question | Command | 
-|---|---|---|
+|---|---|
 | 2 - degree, clustering, density | `python Codes/q2_structure.py` |
 | 3 - assortativity, 100 networks | `python Codes/q3_assortativity.py` |
 | 4c, d - topological link prediction, 16 networks | `python Codes/q4_metrics.py` |
