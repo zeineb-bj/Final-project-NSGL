@@ -7,7 +7,7 @@ import networkx as nx
 import numpy as np
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "Codes"))
 from fb100 import adjacency, load, to_networkx
 from link_prediction import METRICS, evaluate, top_k_pairs
 from q2_structure import clustering
